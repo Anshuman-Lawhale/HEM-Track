@@ -50,4 +50,4 @@ The sample data (about 180 rows) is synthetic.
 Course project for CMP 320 Database Systems, American University of Sharjah (Fall 2026), Group 5:
 Adithya Vagheeswar, Anshuman Lawhale, Aaditya Narayan Agarwal, Zeerak Kamil.
 
-My contributions: [e.g. schema design, SQL queries, Python app]
+My contributions: schema design, Python app
